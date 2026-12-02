@@ -1,0 +1,18 @@
+{
+  "name": "linearmodels",
+  "version": "1.0.0",
+  "title": "مكتبة linearmodels للغة APL",
+  "description": "نماذج خطية. كلمات عربية للغة APL تلف حزمة linearmodels.",
+  "entry": "linearmodels_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "linearmodels"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "linearmodels"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-linearmodels"
+}
